@@ -1,0 +1,142 @@
+{
+  "item": {
+    "id": "com.hachimi.atlas.sts2",
+    "restype": "other",
+    "name": "杀戮尖塔2",
+    "description": "**只剩 8 点生命，下一站就是首领。营火旁，你会躺下休息，还是把手里那张关键牌再敲一次？**\n\n在小米手环上玩《杀戮尖塔2》。从一副起始牌出发，选路线、拿遗物、改造牌组，一路打过三幕。下一局，试试完全不同的打法。\n\n**核心亮点**\n\n1. **看懂敌人的下一招**  \n   敌人头顶会亮出行动意图。拖动攻击牌瞄准敌人，也可以点选出牌。能量有限，挡下这一击，还是抢先解决眼前的威胁？\n\n2. **三位角色，三种打牌思路**  \n   铁甲战士能消耗手牌换取力量，静默猎手擅长飞刀连击和叠毒，故障机器人靠充能球攻守兼备。通过时间线逐步解锁新角色和卡牌。\n\n3. **有时，少一张牌更强**  \n   战斗结束可以选牌，也可以跳过。商店里能花金币移除多余的牌，营火旁能升级常用牌。牌组精简了，关键时刻就更容易抽到想要的那张。\n\n4. **换条路，再爬一次**  \n   标准模式之外，还能逐步解锁自定模式、每日挑战、极速和恐惧。时间不多就试试极速，每幕只有 4 场遭遇。想再挑战一次，也可以输入种子开局。\n\n5. **在手环上随时接着玩**  \n   横屏支持左右旋转，动作速度有三档。战斗振动默认关闭，可在支持的设备上调节强度。三份独立存档保存在手环本地，战斗中保存退出后，从这场战斗的开头继续。简体中文，单人离线，无音频。\n\n**可选扩展**\n\n储君能铸造君王之剑，亡灵契约师能召唤奥斯提，愚者擅长射箭与回收箭矢。三款角色扩展可在 AtlasHub 分别购买、同步安装，再按游戏内的时间线条件解锁。本体可独立游玩。部分截图展示了扩展角色。\n\n**适配手环型号与固件版本**\n\n- 小米手环 9（N66）　3.1.17、3.1.32、3.1.35\n- 小米手环 9 Pro（N67）　3.1.175、3.1.187、3.1.190\n- 小米手环 10（O66）　3.1.26、3.1.28、3.1.33\n- 小米手环 10 Pro（P67）　3.101.028、3.101.036、3.101.043\n- 小米手环 11（Q66）　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n\n**购买须知**\n\n- 这是《杀戮尖塔2》非官方手环版，本体需付费。购买前请核对手环型号、固件版本和手环尾号。点击「安装」不会自动扣款。\n- 每份授权绑定 1 只手环。同一只手环重置或卸载重装后，登录原 AtlasHub 账号即可免费恢复授权。换另一只手环需重新购买。\n- 数字授权发放后，原则上不支持无理由退款。如遇重复扣款、授权未到账或安装失败，可在 AtlasHub「我的」→「关于 AtlasHub」→「反馈与工单」联系售后。\n\n**安装与激活**\n\n1. 在 AstroBox「插件」页搜索并安装 AtlasHub，通过蓝牙连接手环。\n2. 回到本页点「安装」，在插件面板点「打开 AtlasHub」并登录。首次使用请在「手环」页添加设备，按提示安装或更新表盘管理器。\n3. 进入《杀戮尖塔2》详情页，核对手环尾号，购买本体后点「安装」。已有授权可直接安装。\n4. 蓝牙传输完成后，在手环上切换到 AtlasHub 表盘，点《杀戮尖塔2》图标即可离线游玩。",
+    "preview": [
+      "media/01-pro-home.png",
+      "media/02-pro-heroes.png",
+      "media/03-pro-route.png",
+      "media/04-pro-fight.png",
+      "media/05-pro-target.png",
+      "media/06-pro-cards.png",
+      "media/07-pro-shop.png",
+      "media/08-pro-camp.png",
+      "media/09-pro-regent.png",
+      "media/10-pro-defect.png",
+      "media/11-pro-fool.png",
+      "media/12-pro-victory.png",
+      "media/13-narrow-home.png",
+      "media/14-narrow-heroes.png",
+      "media/15-narrow-route.png",
+      "media/16-narrow-fight.png",
+      "media/17-narrow-target.png",
+      "media/18-narrow-cards.png",
+      "media/19-narrow-shop.png",
+      "media/20-narrow-camp.png",
+      "media/21-narrow-regent.png",
+      "media/22-narrow-defect.png",
+      "media/23-narrow-fool.png",
+      "media/24-narrow-victory.png",
+      "media/25-disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "easejun",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=hachimi.sts2",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.2",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "优化战斗和界面绘制，减少发牌、拖牌、打开地图和暂停菜单时的卡顿。\n更新游戏图标，去掉黑色圆底，保留像素卡牌的透明外缘。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.2",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "优化战斗和界面绘制，减少发牌、拖牌、打开地图和暂停菜单时的卡顿。\n更新游戏图标，去掉黑色圆底，保留像素卡牌的透明外缘。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.2",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "优化战斗和界面绘制，减少发牌、拖牌、打开地图和暂停菜单时的卡顿。\n更新游戏图标，去掉黑色圆底，保留像素卡牌的透明外缘。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.2",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "优化战斗和界面绘制，减少发牌、拖牌、打开地图和暂停菜单时的卡顿。\n更新游戏图标，去掉黑色圆底，保留像素卡牌的透明外缘。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.2",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "优化战斗和界面绘制，减少发牌、拖牌、打开地图和暂停菜单时的卡顿。\n更新游戏图标，去掉黑色圆底，保留像素卡牌的透明外缘。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.2",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "优化战斗和界面绘制，减少发牌、拖牌、打开地图和暂停菜单时的卡顿。\n更新游戏图标，去掉黑色圆底，保留像素卡牌的透明外缘。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.2",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "优化战斗和界面绘制，减少发牌、拖牌、打开地图和暂停菜单时的卡顿。\n更新游戏图标，去掉黑色圆底，保留像素卡牌的透明外缘。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "hachimi.sts2"
+      }
+    }
+  }
+}
